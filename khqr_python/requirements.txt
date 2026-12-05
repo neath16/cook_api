@@ -1,0 +1,5 @@
+bakong-khqr
+qrcode
+pillow
+python-dotenv
+requests
